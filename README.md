@@ -21,9 +21,14 @@
 ## Experience & Activities
 
 ### 💼 Work Experience
-* **카카오 클라우드 (Kakao Enterprise)** (2025.11 ~ 현재)
+* **카카오 클라우드 (Kakao Enterprise)** (2025.11 ~)
   * PaaS실 데이터저장플랫폼 파트
   * Managed PostgreSQL, ClickHouse Control Plane 개발
+ 
+### 🐘 Open Source
+* **PostgreSQL** (2026.11 ~)
+  * 권한 없는 사용자가 백엔드를 중단 불가능한 무한 루프에 빠뜨릴 수 있던 버그의 수정 커밋에 **Reviewed-by** 로 등재 (v15 ~ master 백패치) [commit](https://github.com/postgres/postgres/commit/a0a236a241)
+  * 자동 계산 파라미터의 `pending_restart` 오탐 버그(17 ~ master)를 분석해 패치 제출, 리뷰 진행 중 [CommitFest #7784](https://commitfest.postgresql.org/patch/7784/)
 
 ### 🏆 Awards & Honors
 * **2025 산학협력 프로젝트 경진대회** | 우수상 🏅 (2025.12.22)
