@@ -12,6 +12,8 @@
   - 자동 계산 파라미터가 바뀌지 않았는데도 재시작이 필요하다고 표시되는 버그 수정 ([CommitFest #7784](https://commitfest.postgresql.org/patch/7784/), 리뷰 중)
 - **ClickHouse**
   - 입력 포맷 에러를 파일로 기록할 때 INSERT가 "Filename too long"으로 실패하는 버그 수정 ([#145266](https://github.com/ClickHouse/ClickHouse/pull/145266), 리뷰 중)
+- **pg_cron**
+  - `COPY` 작업 하나가 모든 예약 작업을 멈추게 하는 버그 수정 ([#454](https://github.com/citusdata/pg_cron/pull/454), 리뷰 중)
 - **gophercloud**
   - Compute 서버 조회 결과에 `host_status` 필드 추가 ([#4136](https://github.com/gophercloud/gophercloud/pull/4136), 리뷰 중)
 

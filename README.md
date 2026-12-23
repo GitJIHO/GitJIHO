@@ -12,6 +12,8 @@ Mostly Go, Java, Kubernetes and OpenStack.
   - Don't report unchanged auto-tuned settings as needing a restart ([CommitFest #7784](https://commitfest.postgresql.org/patch/7784/), in review)
 - **ClickHouse**
   - Fix inserts failing with "Filename too long" when input format errors are recorded to a file ([#145266](https://github.com/ClickHouse/ClickHouse/pull/145266), in review)
+- **pg_cron**
+  - Fix one `COPY` job stopping every scheduled job ([#454](https://github.com/citusdata/pg_cron/pull/454), in review)
 - **gophercloud**
   - Add `host_status` to compute servers ([#4136](https://github.com/gophercloud/gophercloud/pull/4136), in review)
 
