@@ -15,7 +15,7 @@
 - **pg_cron**
   - `COPY` 작업 하나가 모든 예약 작업을 멈추게 하는 버그 수정 ([#454](https://github.com/citusdata/pg_cron/pull/454), 리뷰 중)
 - **gophercloud**
-  - Compute 서버 조회 결과에 `host_status` 필드 추가 ([#4136](https://github.com/gophercloud/gophercloud/pull/4136), 리뷰 중)
+  - Compute 서버 조회 결과에 `host_status` 필드 추가 ([#4136](https://github.com/gophercloud/gophercloud/pull/4136))
 
 ## 경력
 

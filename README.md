@@ -15,7 +15,7 @@ Mostly Go, Java, Kubernetes and OpenStack.
 - **pg_cron**
   - Fix one `COPY` job stopping every scheduled job ([#454](https://github.com/citusdata/pg_cron/pull/454), in review)
 - **gophercloud**
-  - Add `host_status` to compute servers ([#4136](https://github.com/gophercloud/gophercloud/pull/4136), in review)
+  - Add `host_status` to compute servers ([#4136](https://github.com/gophercloud/gophercloud/pull/4136))
 
 ## Experience
 
